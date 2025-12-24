@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/chess/__init__.py
+src/chess/__main__.py
+src/chess/chess_api.py
+src/chess/server.py
+src/mcpchess.egg-info/PKG-INFO
+src/mcpchess.egg-info/SOURCES.txt
+src/mcpchess.egg-info/dependency_links.txt
+src/mcpchess.egg-info/entry_points.txt
+src/mcpchess.egg-info/requires.txt
+src/mcpchess.egg-info/top_level.txt
